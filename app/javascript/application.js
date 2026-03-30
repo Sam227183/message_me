@@ -12,5 +12,8 @@ window.addEventListener('DOMContentLoaded', function() {
 document.addEventListener('turbo:load', function() {
   if (window.$) {
     $('.ui.dropdown').dropdown();
+    $('.message .close').on('click', function() {
+    $(this).closest('.message').transition('fade');
+  });
   }
 });
