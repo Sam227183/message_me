@@ -1,3 +1,6 @@
+<%= turbo_stream_from "chatroom" %>
+
+<!-- rest of your chatroom page: messages list, form, etc. -->
 <h4 class="ui center aligned medium icon header">
   <i class="circular yellow envelope square icon"></i>
   Say Somethin'
@@ -5,9 +8,9 @@
 
 <div class="ui grid">
   <div class="ten wide column">
-    <div class="ui fluid raised card chatbox" style="min-height: 500px;">
-      <div class="content">
-        <div class="ui feed">
+    <div class="ui fluid raised card chatbox" style="height: 500px;">
+      <div class="ui segment" style="height: 420px; overflow-y: auto;">
+        <div id="messages" class="ui feed">
           <%= render @messages %>
         </div>
       </div>

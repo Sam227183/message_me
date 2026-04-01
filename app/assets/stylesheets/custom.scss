@@ -1,1 +1,17 @@
 @import "semantic-ui";
+
+.ui.feed{
+  display: block !important;
+  height: 200px !important;
+  max-height: 200px !important;
+  overflow-y: scroll !important;
+  border: 2px solid blue !important;
+}
+
+// #messages {
+//   display: block !important;
+//   height: 200px !important;
+//   max-height: 200px !important;
+//   overflow-y: scroll !important;
+//   border: 2px solid blue !important;
+// }
